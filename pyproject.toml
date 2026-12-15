@@ -13,7 +13,7 @@ authors = [{ name = "AWS Data Engineering" }]
 dependencies = [
     "boto3==1.43.126",
     "botocore==1.43.126",
-    "osmium==4.3.2",
+    "osmium==4.4.0",
     "pyarrow==26.0.1",
 ]
 
